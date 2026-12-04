@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>パート・アルバイト募集｜協栄クリーニング札幌 本店</title>
+<meta name="description" content="未経験歓迎。協栄クリーニング札幌 本店の受付スタッフ・工場スタッフを募集しています。事前予約で店舗見学も可能です。">
+<style>
+  :root {
+    --ink: #1d2124;
+    --paper: #f6f7f6;
+    --mute: #6c7379;
+    --line: #d9dddd;
+    --mincho: "Hiragino Mincho ProN", "Yu Mincho", "游明朝", "YuMincho", "Noto Serif JP", serif;
+    --gothic: "Hiragino Sans", "Yu Gothic", "游ゴシック", "Noto Sans JP", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--gothic);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 2;
+    letter-spacing: .04em;
+    word-break: keep-all;
+    line-break: strict;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  .ln { display: block; white-space: nowrap; }
+  img { max-width: 100%; display: block; }
+
+  /* ---------- FV ---------- */
+  .fv {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 680px;
+    background: url("images/fv.jpg") center / cover no-repeat;
+    overflow: hidden;
+  }
+  .fv-brand {
+    position: absolute;
+    left: 40px;
+    top: 36px;
+    writing-mode: vertical-rl;
+    font-size: 12px;
+    letter-spacing: .35em;
+    line-height: 2.4;
+    color: var(--ink);
+  }
+  .fv-copy {
+    position: absolute;
+    left: 150px;
+    top: 12%;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(26px, 3.2vw, 46px);
+    line-height: 2.1;
+    letter-spacing: .2em;
+    color: var(--ink);
+  }
+  .fv-info {
+    position: absolute;
+    right: 48px;
+    bottom: 140px;
+    text-align: right;
+  }
+  .fv-intro { font-size: 15px; line-height: 2.1; letter-spacing: .08em; }
+  .fv-cta { margin-top: 28px; }
+
+  /* ---------- Button ---------- */
+  .btn {
+    display: inline-block;
+    min-width: 230px;
+    padding: 18px 36px;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: .12em;
+    border-radius: 0;
+    transition: background-color .45s ease, color .45s ease, letter-spacing .45s ease, transform .45s ease;
+    cursor: pointer;
+  }
+  .btn:hover { background: #fff; color: var(--ink); letter-spacing: .18em; transform: translateY(-2px); }
+  .btn-outline { background: transparent; color: var(--ink); }
+
+  /* ---------- Sections ---------- */
+  .section { padding: 160px 8vw; }
+  .feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 96px;
+    align-items: center;
+    max-width: 1560px;
+    margin: 0 auto;
+  }
+  .feature + .feature { margin-top: 180px; }
+  .feature-img { width: 100%; overflow: hidden; aspect-ratio: 1 / 1; }
+  .feature-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s ease; }
+  .feature:hover .feature-img img { transform: scale(1.03); }
+  .feature.img-right .feature-img { order: 2; }
+  .feature.img-right .feature-text { order: 1; }
+  .feature-text { padding: 0 8px; }
+  .label {
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: .3em;
+    color: var(--mute);
+    margin-bottom: 18px;
+  }
+  .feature-title {
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(24px, 2.6vw, 34px);
+    line-height: 1.8;
+    letter-spacing: .12em;
+    margin-bottom: 28px;
+  }
+  .feature-text p { font-size: 15px; color: #3a4045; }
+  .feature-text p + p { margin-top: 1.2em; }
+
+  .task-list {
+    list-style: none;
+    margin-top: 28px;
+    border-top: 1px solid var(--line);
+  }
+  .task-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    color: #3a4045;
+  }
+
+  .solo { grid-column: 1 / -1; max-width: 760px; margin: 0 auto; text-align: center; }
+  .solo .task-list, .solo .faq { margin-left: auto; margin-right: auto; max-width: 560px; text-align: left; }
+  .faq dt {
+    font-family: var(--mincho);
+    font-size: 15px;
+    margin-top: 22px;
+  }
+  .faq dd { font-size: 14px; color: #3a4045; margin-top: 4px; }
+
+  /* ---------- Requirements / Access ---------- */
+  .band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .band-inner { max-width: 960px; margin: 0 auto; }
+  .band-title {
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(26px, 2.6vw, 34px);
+    letter-spacing: .15em;
+    text-align: center;
+    margin-bottom: 56px;
+  }
+  .req-table, .info-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .req-table th, .req-table td,
+  .info-table th, .info-table td {
+    text-align: left;
+    padding: 16px 8px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    font-weight: 400;
+  }
+  .req-table th, .info-table th { width: 28%; color: var(--mute); letter-spacing: .08em; }
+  .info-table a { color: var(--ink); }
+
+  .access-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .access-title {
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(26px, 2.6vw, 34px);
+    letter-spacing: .15em;
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+  .map-wrap iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: 0;
+    filter: grayscale(.15);
+  }
+  .map-btn-wrap { margin-top: 24px; text-align: right; }
+
+  .apply { text-align: center; padding: 140px 8vw; }
+  .apply-copy {
+    font-family: var(--mincho);
+    font-size: clamp(22px, 2.4vw, 30px);
+    letter-spacing: .15em;
+    line-height: 2.2;
+    margin-bottom: 40px;
+  }
+
+  footer {
+    padding: 56px 8vw 48px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--mute);
+    letter-spacing: .15em;
+  }
+  footer .f-name { font-family: var(--mincho); font-size: 15px; color: var(--ink); margin-bottom: 8px; }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1.1s ease, transform 1.1s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px) {
+    .feature { gap: 56px; }
+    .access-inner { gap: 48px; }
+    .fv-copy { left: 120px; }
+  }
+
+  @media (max-width: 768px) {
+    .fv {
+      min-height: auto;
+      display: flex;
+      flex-direction: column;
+      padding: 120px 28px 72px;
+      background-position: 62% center;
+    }
+    .fv-brand { position: absolute; left: 16px; top: 28px; font-size: 11px; line-height: 2.2; }
+    .fv-copy {
+      position: relative;
+      left: auto; top: auto;
+      font-size: 34px;
+      line-height: 2;
+      height: 420px;
+      align-self: flex-start;
+      margin-left: 56px;
+    }
+    .fv-info { position: relative; right: auto; bottom: auto; margin-top: 40px; text-align: left; }
+    .fv-intro { font-size: 14px; line-height: 2; }
+    .fv-intro .ln { white-space: normal; }
+    .fv-cta .btn { width: 100%; min-width: 0; }
+
+    .section { padding: 96px 24px; }
+    .feature, .access-inner { grid-template-columns: 1fr; gap: 40px; }
+    .feature.img-right .feature-img,
+    .feature.img-right .feature-text { order: initial; }
+    .feature + .feature { margin-top: 110px; }
+    .feature-img { aspect-ratio: 4 / 3.4; }
+    .feature-text { padding: 0; }
+    .feature-text .ln { white-space: normal; }
+    .solo { text-align: left; }
+    .req-table th, .info-table th { width: 36%; }
+    .map-wrap iframe { height: 320px; }
+    .map-btn-wrap { text-align: center; }
+    .map-btn-wrap .btn { width: 100%; min-width: 0; }
+    .apply .btn { width: 100%; min-width: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= FV ================= -->
+<section class="fv" id="top">
+  <div class="fv-brand">
+    <span>協栄クリーニング札幌 本店</span>
+    <span>パート・アルバイト募集</span>
+  </div>
+
+  <h1 class="fv-copy">
+    <span class="ln">大切な一着を、</span>
+    <span class="ln">あなたの手で。</span>
+  </h1>
+
+  <div class="fv-info">
+    <p class="fv-intro">
+      <span class="ln">町のクリーニング屋で、</span>
+      <span class="ln">新しいキャリアを。</span>
+      <span class="ln">未経験歓迎、働きやすさ◎</span>
+      <span class="ln">お客様にとってもスタッフにとっても、</span>
+      <span class="ln">心地よい場所であり続ける環境を。</span>
+    </p>
+    <div class="fv-cta">
+      <a class="btn" href="#jobs">募集内容を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 受付スタッフ（画像左） ================= -->
+<section class="section" id="jobs">
+  <div class="feature reveal">
+    <div class="feature-img">
+      <img src="images/section-01.jpg" alt="受付スタッフの接客">
+    </div>
+    <div class="feature-text">
+      <p class="label">01 — RECEPTION</p>
+      <h2 class="feature-title">
+        <span class="ln">お店の顔として、</span>
+        <span class="ln">活躍する受付スタッフ。</span>
+      </h2>
+      <p>
+        <span class="ln">「いらっしゃいませ」から「ありがとうございました」まで、</span>
+        <span class="ln">丁寧な接客をお願いしています。</span>
+      </p>
+      <p>
+        <span class="ln">お客様がお持ち込みになった衣類の「お預かり」「お渡し」「タグ付け」「検品」などが主な仕事です。</span>
+        <span class="ln">あいさつ・笑顔・身だしなみを大切にしています。</span>
+      </p>
+      <ul class="task-list">
+        <li>カウンター接客</li>
+        <li>タグ付け</li>
+        <li>検品</li>
+        <li>店内清掃</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 工場スタッフ（画像右） ================= -->
+<section class="section">
+  <div class="feature img-right reveal">
+    <div class="feature-img">
+      <img src="images/section-02.jpg" alt="工場でのクリーニング作業">
+    </div>
+    <div class="feature-text">
+      <p class="label">02 — FACTORY</p>
+      <h2 class="feature-title">
+        <span class="ln">工場スタッフ。</span>
+        <span class="ln">業界未経験の方も大歓迎です。</span>
+      </h2>
+      <p>
+        <span class="ln">お洋服の洗いやアイロンがけ、仕上がったお洋服の包装などをお任せしています。</span>
+        <span class="ln">まずは簡単なことからお教えします。</span>
+      </p>
+      <p>
+        <span class="ln">希望の方には、しみ抜きや皮革製品の色補正なども</span>
+        <span class="ln">お教えすることができます。将来的には工場長など管理職としてのキャリアアップも可能です。</span>
+      </p>
+      <ul class="task-list">
+        <li>仕分け</li>
+        <li>洗い</li>
+        <li>シミ抜き</li>
+        <li>プレス／アイロンがけ</li>
+        <li>包装</li>
+        <li>工場内清掃</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 福利厚生・見学・FAQ（画像なし） ================= -->
+<section class="section">
+  <div class="feature reveal">
+    <div class="feature-text solo">
+      <p class="label">03 — BENEFITS</p>
+      <h2 class="feature-title">
+        <span class="ln">働く前に、安心して</span>
+        <span class="ln">ご確認いただけます。</span>
+      </h2>
+      <p>
+        <span class="ln">事前予約で店舗を見学できます。</span>
+        <span class="ln">WEBまたは電話で希望日時を選択してください。平日・土日どちらも対応可能です。</span>
+      </p>
+      <p>
+        <span class="ln">接客カウンターから加工ラインまでご案内し、働く環境や雰囲気を体感できます。</span>
+        <span class="ln">見学時に色々質問できるので、入社後のイメージがつきやすいと好評です。</span>
+      </p>
+      <ul class="task-list" style="margin-top:36px;">
+        <li>交通費　3km以上、1日500円まで</li>
+        <li>資格取得支援（クリーニング師など）</li>
+        <li>社員割引（クリーニング代30％OFF）</li>
+        <li>制服貸与</li>
+      </ul>
+      <dl class="faq" style="margin-top:48px;">
+        <dt>Q．未経験でも大丈夫？</dt>
+        <dd>はい。入社時研修と先輩のサポートで、イチから丁寧に教えます。現在、約7割が未経験スタートです。</dd>
+        <dt>Q．キャリアアップはできる？</dt>
+        <dd>店長・工場長など管理職への昇進実績があります。意欲や成果をしっかり評価します。</dd>
+        <dt>Q．シフトの融通は利く？</dt>
+        <dd>1か月単位で希望を聞いてシフトを作成します。子育て中の方やWワークの方も無理なく働いています。</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 工場作業スタッフ 募集要項 ================= -->
+<section class="band">
+  <div class="band-inner section" style="padding-top:120px;padding-bottom:120px;">
+    <h2 class="band-title reveal">工場作業スタッフ 募集要項</h2>
+    <table class="req-table reveal">
+      <tr><th>雇用形態</th><td>パート・アルバイト</td></tr>
+      <tr><th>時給</th><td>1,100円</td></tr>
+      <tr><th>勤務時間</th><td>月曜〜土曜　8:00 または 9:00〜15:00<br>日曜・祝日　10:00〜14:00<br>（荷物の量によって終業時間は前後します）</td></tr>
+      <tr><th>休日</th><td>水曜・年末年始・GW・お盆</td></tr>
+      <tr><th>仕事内容</th><td>お客様がお持ち込みした衣類の点検、洗った衣類をハンガーにかける、機械を使った整形作業、簡単なアイロンがけ、仕上がり品の包装・仕分け、工場のお掃除など</td></tr>
+      <tr><th>交通費</th><td>3km以上、1日500円まで</td></tr>
+      <tr><th>備考</th><td>研修制度・雇用保険あり。明るく元気な方大歓迎です。経験者・未経験者ともにしっかりサポートしますので、ご安心ください。</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 店舗情報 ================= -->
+<section class="section" id="access">
+  <div class="access-inner">
+    <div class="reveal">
+      <h2 class="access-title">店舗情報</h2>
+      <table class="info-table">
+        <tr><th>店名</th><td>協栄クリーニング札幌 本店</td></tr>
+        <tr><th>勤務地</th><td>〒062-0934　北海道札幌市豊平区平岸4条4丁目1-4</td></tr>
+        <tr><th>社員割引</th><td>クリーニング代30％OFF</td></tr>
+      </table>
+    </div>
+
+    <div class="reveal">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2916.113604169636!2d141.37122607565527!3d43.0390411919364!2m3!1f0!2f0!3f0!3m2!1m2!1s0x5f0b2a377ec37cb1%3A0x83877912e112bea0!2z44iy5Y2U5qCE44Kv44Oq44O844OL44Oz44Kw5pyt5bmMIOacrOW6lw!5e0!3m2!1sja!2sjp!4v1796278896266!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="協栄クリーニング札幌 本店の地図"></iframe>
+      </div>
+      <div class="map-btn-wrap">
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%94%E6%A0%84%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%9C%AD%E5%B9%8C%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">地図を開く</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 応募 ================= -->
+<section class="apply">
+  <p class="apply-copy reveal">
+    <span class="ln">私たちと一緒に、</span>
+    <span class="ln">働いてみませんか？</span>
+  </p>
+  <a class="btn" href="https://k-c-s1958.com/recruit/entry/detail_1754354211.html" target="_blank" rel="noopener">応募フォームへ</a>
+</section>
+
+<footer>
+  <p class="f-name">協栄クリーニング札幌 本店</p>
+  <p>© Kyoei Cleaning</p>
+</footer>
+
+<script>
+  // Fade-in on scroll (no external libraries)
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
